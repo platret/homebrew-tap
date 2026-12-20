@@ -31,4 +31,4 @@ jobs:
       - name: brew audit
         env:
           TAP_NAME: ${{ steps.set-up-homebrew.outputs.tap-name }}
-        run: brew audit --cask --strict --online "$TAP_NAME/tabbit"
+        run: brew audit --cask --strict --online "$TAP_NAME/tabbit" "$TAP_NAME/backstage"
