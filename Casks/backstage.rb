@@ -1,6 +1,6 @@
 cask "backstage" do
-  version "0.2.0"
-  sha256 "90de1a604fc736a90189b37082948439e3be808ee2778f1e7bea070552f04299"
+  version "0.3.0"
+  sha256 "017b6359171ccb678a41ded3b1a0a5baaee29d9c89979fddb7f59c11d757d1cd"
 
   url "https://github.com/platret/backstage/releases/download/v#{version}/Backstage-#{version}-macos.zip"
   name "Backstage"
